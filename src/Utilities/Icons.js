@@ -1,0 +1,43 @@
+import callsIcon from "../Assets/Img/svg/callsIcon.svg"
+import chartIcon from "../Assets/Img/svg/chartIcon.svg"
+import contactsIcon from "../Assets/Img/svg/contactsIcon.svg"
+import dashboardIcon from "../Assets/Img/svg/dashboardIcon.svg"
+import decreaseCredit from "../Assets/Img/svg/decreaseCredit.svg"
+import documentsIcon from "../Assets/Img/svg/documentsIcon.svg"
+import FilterIcon from "../Assets/Img/svg/FilterIcon.svg"
+import FindIcon from "../Assets/Img/svg/FindIcon.svg"
+import IncreaseCredit from "../Assets/Img/svg/IncreaseCredit.svg"
+import leadsIcon from"../Assets/Img/svg/leadsIcon.svg"
+import logo from "../Assets/Img/svg/logo.svg"
+import meetingIcon from "../Assets/Img/svg/meetingIcon.svg"
+import Notification from "../Assets/Img/svg/Notification.svg"
+import projectsIcon from "../Assets/Img/svg/projectsIcon.svg"
+import SearchIcon from "../Assets/Img/svg/SearchIcon.svg"
+import UserIcon from "../Assets/Img/svg/UserIcon.svg"
+import ActiveLeadIcon from "../Assets/Img/svg/ActiveLeadicon.svg"
+import SideBarCloseIcon from "../Assets/Img/svg/SideBarCloseIcon.svg"
+import SideBarOpenIcon from "../Assets/Img/svg/SideBarOpenIcon.svg"
+import ArrowDownIcon from "../Assets/Img/svg/ArrowDownIcon.svg"
+
+export {
+ callsIcon,
+ chartIcon,
+ contactsIcon,
+ dashboardIcon,
+ decreaseCredit,
+ documentsIcon,
+ FilterIcon,
+ FindIcon,
+ IncreaseCredit,
+ leadsIcon,
+ logo,
+ meetingIcon,
+ Notification,
+ projectsIcon,
+ SearchIcon,
+ UserIcon,
+ ActiveLeadIcon,
+ SideBarCloseIcon,
+ SideBarOpenIcon,
+ ArrowDownIcon
+}

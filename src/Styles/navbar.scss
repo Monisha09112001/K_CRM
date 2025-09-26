@@ -1,0 +1,72 @@
+.navbar {
+  background: $secondary-color;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .search-box {
+    input {
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 6px 12px;
+      outline: none;
+    }
+  }
+
+  .search-container {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+
+    img {
+      width: 20px;
+    }
+  }
+
+  .actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    i {
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .UserIcon {
+      width: 35px;
+    }
+    .Notification,
+    .FindIcon {
+      width: 18px;
+    }
+  }
+
+  .left-container {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+  }
+
+  .nav-chart {
+    display: flex;
+    gap: 4px;
+    align-items: flex-start;
+    .chartIcon {
+      width: 20px;
+    }
+    .trditional-crmcontaier {
+      display: flex;
+      gap: 3px;
+      align-items: baseline;
+      p {
+        font-size: 15px;
+      }
+    }
+    .arrowdown {
+      width: 15px;
+    }
+  }
+}
