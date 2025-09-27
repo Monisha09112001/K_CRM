@@ -18,6 +18,12 @@ import ActiveLeadIcon from "../Assets/Img/svg/ActiveLeadicon.svg"
 import SideBarCloseIcon from "../Assets/Img/svg/SideBarCloseIcon.svg"
 import SideBarOpenIcon from "../Assets/Img/svg/SideBarOpenIcon.svg"
 import ArrowDownIcon from "../Assets/Img/svg/ArrowDownIcon.svg"
+import DeleteIcon from "../Assets/Img/svg/DeleteIcon.svg"
+import EditIcon from "../Assets/Img/svg/EditIcon.svg"
+import ViewIcon from "../Assets/Img/svg/ViewIcon.svg"
+import LeftArrow from "../Assets/Img/svg/leftArrow.svg"
+import RightArrow from "../Assets/Img/svg/RightArrow.svg"
+import LogoutIcon from "../Assets/Img/svg/logoutIcon.svg"
 
 export {
  callsIcon,
@@ -39,5 +45,11 @@ export {
  ActiveLeadIcon,
  SideBarCloseIcon,
  SideBarOpenIcon,
- ArrowDownIcon
+ ArrowDownIcon,
+ DeleteIcon,
+ EditIcon,
+ ViewIcon,
+ LeftArrow,
+ RightArrow,
+ LogoutIcon
 }
