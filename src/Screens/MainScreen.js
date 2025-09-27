@@ -3,7 +3,7 @@ import SideBer from "../Layouts/SideBar";
 import "../Styles/main.scss";
 import Leads from "./Leads";
 import { useState } from "react";
-import LeadView from "./LeadView";
+import ViewLead from "./ViewLead";
 
 const MainScreen = () => {
   const [view, setView] = useState(false);
@@ -19,7 +19,7 @@ const MainScreen = () => {
 
           <div className="mainContainer">
             {view ? (
-              <LeadView setView={() => setView(!view)} view={view}/>
+              <ViewLead setView={() => setView(!view)} view={view}/>
             ) : (
               <Leads setView={() => setView(!view)} view={view} />
             )}

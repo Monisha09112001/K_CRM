@@ -15,7 +15,7 @@ import {
   UserImage,
 } from "../Utilities/Icons";
 
-const LeadView = ({setView,view}) => {
+const ViewLead = ({setView,view}) => {
   return (
     <>
     <div style={{display:"flex",justifyContent:"space-between",alignItems:"center"}}>
@@ -302,4 +302,4 @@ const LeadView = ({setView,view}) => {
   );
 };
 
-export default LeadView;
+export default ViewLead;
