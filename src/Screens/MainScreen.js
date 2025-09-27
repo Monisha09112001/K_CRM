@@ -1,30 +1,32 @@
-import Navbar from "../Layouts/Navbar"
-import SideBer from "../Layouts/SideBar"
-import "../Styles/main.scss"
-import Leads from "./Leads"
+import Navbar from "../Layouts/Navbar";
+import SideBer from "../Layouts/SideBar";
+import "../Styles/main.scss";
+import Leads from "./Leads";
+import { useState } from "react";
+import LeadView from "./LeadView";
 
-const MainScreen = ()=>
-{
-    return<>
-     <div className="container">
-<SideBer/>
-     <main className="content">
+const MainScreen = () => {
+  const [view, setView] = useState(false);
 
-    
-<Navbar/>
+  console.log(view, "view");
 
-<div className="mainContainer">
-<Leads/>
+  return (
+    <>
+      <div className="container">
+        <SideBer />
+        <main className="content">
+          <Navbar />
 
-</div>
-     </main>
-
-
-
-
-
-     </div>
-
+          <div className="mainContainer">
+            {view ? (
+              <LeadView setView={() => setView(!view)} view={view}/>
+            ) : (
+              <Leads setView={() => setView(!view)} view={view} />
+            )}
+          </div>
+        </main>
+      </div>
     </>
-}
-export default MainScreen
+  );
+};
+export default MainScreen;

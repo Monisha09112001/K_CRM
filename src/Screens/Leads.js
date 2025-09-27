@@ -1,7 +1,16 @@
 import CustomTable from "../Components/CustomTable";
 import "../Styles/main.scss";
 
-const Leads = () => {
+const Leads = ({ setView, view }) => {
+  const leadsHeader = [
+    "Name",
+    "Description",
+    "Status",
+    "Source",
+    "Size",
+    "Interest",
+    "Actions",
+  ];
   // Sample Leads Data (array of objects)
   const leadsData = [
     {
@@ -51,8 +60,13 @@ const Leads = () => {
     },
   ];
 
+  const onPressView = () => {
+    setView(!view);
+  };
+
   return (
     <>
+    <h3>Leads</h3>
       {/* Cards */}
       <div className="cards">
         <div className="card">
@@ -85,11 +99,12 @@ const Leads = () => {
       </div>
 
       {/* Pass data as props */}
-      <CustomTable data={leadsData}
-      title="All Leads"
-      btntext="Add Leads"
-     
-
+      <CustomTable
+        headerData={leadsHeader}
+        data={leadsData}
+        title="All Leads"
+        btntext="Add Leads"
+        onPressView={() => onPressView()}
       />
     </>
   );

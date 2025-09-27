@@ -13,7 +13,6 @@ const Navbar = () => {
     <>
       <div className="navbar">
         <div className="search-container">
-          <img src={SideBarCloseIcon} alt="logo" />
           <div className="search-box">
             <input type="text" placeholder="Search" />
           </div>
@@ -22,10 +21,10 @@ const Navbar = () => {
         <div className="left-container">
           <div className="nav-chart">
             <img src={chartIcon} alt="chartIcon" className="chartIcon" />
-           <div className="trditional-crmcontaier">
-            <p>Traditional CRM </p>
-<img src={ArrowDownIcon} alt="arrowup" className="arrowdown"/>
-           </div>
+            <div className="trditional-crmcontaier">
+              <p>Traditional CRM </p>
+              <img src={ArrowDownIcon} alt="arrowup" className="arrowdown" />
+            </div>
           </div>
 
           <div className="actions">

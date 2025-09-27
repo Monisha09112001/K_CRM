@@ -1,0 +1,21 @@
+.btn {
+  background: $primary-color;
+  color: $secondary-color;
+  padding: 7px 14px;
+
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+
+  &:hover {
+    background: darken($primary-color, 8%);
+  }
+}
+.transparant-btn {
+  color: #1b92b5;
+  padding: 7px 14px;
+  border-radius: 6px;
+  border: 1px solid #1b92b5;
+  cursor: pointer;
+  background: white;
+}

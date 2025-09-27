@@ -3,15 +3,25 @@
 @import "navbar";
 @import "cards";
 @import "table";
+@import "viewlead";
+@import "button";
+@import "cardContainer";
 
 body {
-  font-family: 'Arial', sans-serif;
+  font-family: "Arial", sans-serif;
   background: $light-gray;
   margin: 0;
   padding: 0;
   color: $text-dark;
 }
-p,img,h1,h2,h3,h4,h5,h6{
+p,
+img,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   padding: 0;
   margin: 0;
 }
@@ -24,7 +34,12 @@ p,img,h1,h2,h3,h4,h5,h6{
   }
 }
 
-.mainContainer{
-    padding: 20px;
-
+.mainContainer {
+  padding: 20px;
+}
+.NoDataFound {
+  color: $text-light;
+  text-align: center;
+  font-size: 10px;
+  padding: 20px;
 }

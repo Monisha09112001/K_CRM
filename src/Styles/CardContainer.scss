@@ -1,0 +1,20 @@
+.card-container {
+  border: 1px solid $container-border-color;
+  border-radius: 10px;
+
+  .header-section {
+    padding: 5px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: $primary-color;
+    border-radius: 10px 10px 0 0;
+    h3 {
+      color: $secondary-color;
+      font-size: 17px;
+    }
+  }
+  .children-section {
+    padding: 18px;
+  }
+}

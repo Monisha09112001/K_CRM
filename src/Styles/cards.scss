@@ -2,13 +2,14 @@
   display: flex;
   gap: 15px;
   margin: 20px 0;
+  flex-wrap: wrap;
 
   .card {
     flex: 1;
     background: $secondary-color;
     padding: 15px;
     border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 
     .title {
       font-size: 14px;

@@ -1,10 +1,10 @@
-import './App.css';
-import MainScreen from './Screens/MainScreen';
+import "./App.css";
+import MainScreen from "./Screens/MainScreen";
 
 function App() {
   return (
-    <div >
-     <MainScreen/>
+    <div>
+      <MainScreen />
     </div>
   );
 }
